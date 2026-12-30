@@ -1,0 +1,1 @@
+Este ZIP contém código-fonte Flutter. Não contém APK compilado. A sincronização online ainda não está activa; configure Firebase antes de usar cópias de segurança cloud.
